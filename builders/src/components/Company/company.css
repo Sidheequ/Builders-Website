@@ -1,0 +1,262 @@
+.company {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #e8f0f5;
+  padding: 0px 0;
+
+}
+
+.company-hero {
+  display: flex;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px;
+  align-items: flex-start;
+}
+
+.company-cover {
+  width: 50%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 10px;
+  flex-shrink: 0;
+  margin-top: 30px;
+}
+
+.company-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.company-hero-text {
+  width: 50%;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 0;
+}
+
+.company-intro {
+  color: #2c3e50;
+  font-size: 17px;
+  line-height: 1.8;
+  text-align: justify;
+  margin: 0;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  margin-top: 30px;
+}
+
+
+/* Navigation Tabs */
+.company-tabs {
+  display: flex;
+  gap: 0;
+  padding: 0 40px;
+  margin-top: 30px;
+  border-bottom: 2px solid #d0dde8;
+}
+
+.company-tab {
+  padding: 15px 30px;
+  background-color: transparent;
+  border: none;
+  color: #6b8fa3;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+  position: relative;
+  bottom: -2px;
+}
+
+.company-tab:hover {
+  color: #2c5f7d;
+  background-color: rgba(44, 95, 125, 0.05);
+}
+
+.company-tab.active {
+  color: #1a4a66;
+  border-bottom-color: #1a4a66;
+  font-weight: 600;
+}
+
+/* Content Container */
+.company-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px;
+  background-color: #ffffff;
+  margin-top: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Services List */
+.company-services-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 30px 0;
+}
+
+.company-services-list li {
+  padding: 10px 0;
+  padding-left: 25px;
+  position: relative;
+  color: #2c3e50;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.company-services-list li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #1a4a66;
+  font-size: 24px;
+  line-height: 1;
+}
+
+/* Paragraphs */
+.company-paragraph {
+  margin: 20px 0;
+  color: #2c3e50;
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* Highlighted Paragraph with Left Border */
+.company-paragraph.highlighted {
+  padding-left: 20px;
+  margin: 30px 0;
+  border-left: 4px solid #1a4a66;
+  background-color: rgba(26, 74, 102, 0.02);
+  padding: 20px;
+  border-radius: 4px;
+}
+
+/* Collapsible Sections */
+.company-accordion {
+  margin-top: 40px;
+}
+
+.company-accordion-item {
+  background-color: #ffffff;
+  border: 1px solid #d0dde8;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.company-accordion-item:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.company-accordion-header {
+  padding: 20px 25px;
+  background-color: #f0f7fa;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  user-select: none;
+  transition: background-color 0.3s ease;
+}
+
+.company-accordion-header:hover {
+  background-color: #e8f0f5;
+}
+
+.company-accordion-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a4a66;
+  margin: 0;
+}
+
+.company-accordion-icon {
+  width: 20px;
+  height: 20px;
+  color: #6b8fa3;
+  transition: transform 0.3s ease;
+}
+
+.company-accordion-item.active .company-accordion-icon {
+  transform: rotate(180deg);
+}
+
+.company-accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+  padding: 0 25px;
+}
+
+.company-accordion-item.active .company-accordion-content {
+  max-height: 1000px;
+  padding: 20px 25px;
+}
+
+.company-accordion-text {
+  color: #2c3e50;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .company-hero {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .company-cover {
+    width: 100%;
+    height: 300px;
+  }
+
+  .company-hero-text {
+    width: 100%;
+  }
+
+  .company-intro {
+    font-size: 15px;
+    padding: 25px;
+  }
+
+  .company-content {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  .company-tabs {
+    padding: 0 20px;
+    flex-wrap: wrap;
+  }
+
+  .company-tab {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+
+  .company-paragraph {
+    font-size: 15px;
+    text-align: left;
+  }
+
+  .company-accordion-header {
+    padding: 15px 20px;
+  }
+
+  .company-accordion-title {
+    font-size: 16px;
+  }
+}
+
